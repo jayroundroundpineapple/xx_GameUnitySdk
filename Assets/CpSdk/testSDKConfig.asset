@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30eec3b7d657144e5a28be95e99b4fd8, type: 3}
+  m_Name: testSDKConfig
+  m_EditorClassIdentifier: 
+  appKey: PFPWEJCD36986085
+  sdkVersion: 1.0.0
+  baseUrl: https://fxcasual.com/prerefer/
+  maxSdkKey: F3P2oCEaealcb01ps21OBJVDnU2Cmx8ApK3i98xATZ7z0WQ5OIdkTuvmoB23bAOcDthJQBofIB4CkUKbSzh4yt
+  rewardAdUnitId: 7995ecde96d6e4e0
+  appOpenAdUnitId: 
+  interstitialAdUnitId: 324cd547f199f79a
+  testDeviceIds:
+  - 94c37467-ea7b-4d3a-a7c6-9c1c40ddef03
+  appsFlyerDevKey: C5oecN4fFhTGErjGHiqxuk
+  appsFlyerAppId: com.xxlamb.demo

@@ -1,0 +1,66 @@
+﻿# 忽略Unity构建输出文件夹（包含你提到的build，兼容大小写）
+build/
+Build/
+Builds/
+
+# 忽略Unity临时文件目录（Unity自动生成，必忽略）
+Temp/
+
+# 忽略Unity库文件目录（Unity编译生成，必忽略）
+Library/
+
+# 忽略obj目录（C#编译临时文件）
+obj/
+
+# 忽略Unity导出的中间文件
+ExportedObj/
+
+# 忽略日志文件
+*.log
+sysinfo.txt
+
+# 忽略调试相关文件
+*.pdb
+*.mdb
+*.svd
+
+# 忽略Unity缓存文件
+.vs/
+.consulo/
+.gradle/
+UserData/
+.mono/
+.unity/
+
+# 忽略IDE配置文件（Visual Studio、Rider等）
+*.sln
+*.csproj
+*.unityproj
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# 忽略系统自动生成的文件
+.DS_Store  # Mac系统
+Thumbs.db  # Windows系统
+
+# 忽略Unity打包的资源包（如果不需要跟踪）
+*.unitypackage
+
+# 忽略Addressables远程构建缓存
+Library/Addressables/
+
+# 忽略Shader变体收集文件
+Library/ShaderCache/
+Library/ShaderVariants/
+#忽略ios的xcframweork
+/Assets/Plugins/iOS/*.xcframework/
